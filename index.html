@@ -86,11 +86,11 @@
  <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Word count function ////////////////////////////// -->
   <!-- //////////////////////////////////////////////////////////////////////////////// -->
-
+<!-- Placeholder for total word count -->
 <p id="totalWordCount"></p>
 <hr>
-        <script>
-          // Function to calculate and display word count for a specified section
+<script>
+  // Function to calculate and display word count for a specified section
   function displayWordCount(sectionId, outputId) {
     // Get the text content from the specified section
     const text = document.getElementById(sectionId).textContent;
@@ -105,19 +105,16 @@
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const HistoryandanalyseofrocketpupulsionCount = displayWordCount("Historyandanalyseofrocketpupulsion_InText");
+    const historyAndAnalysisOfRocketPropulsionCount = displayWordCount("historyAndAnalysisOfRocketPropulsion_InText");
+    const ConclusionsCount = displayWordCount("Conclusions_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + HistoryandanalyseofrocketpupulsionCount;
+    const totalWordCount = IntroductionCount + historyAndAnalysisOfRocketPropulsionCount + ConclusionsCount
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
   window.onload = displayTotalWordCount;
 </script>
-    // Initial load to display the time on page load
-    window.onload = getLastUpdatedTime;
-
-        </script>
 
       
 
@@ -220,6 +217,7 @@
     
         <!-- Conclusions Section -->
         <h3 id="Conclusion">Conclusions</h3>
+          <pre id="Conclusion_InText">
         <p class="ex1">The paper analysed the development of rocket propulsions and its historical development and technological evolution of rocket booster. This paper shows Key developments i.e. Goddard’s liquid-fuel innovations and the large-scale rockets of the Space Race, NASA’s Space Shuttle programme (<a href="#ref-NASA2010b">NASA, 2010b</a>) and modern private-sector systems such as SpaceX’s recoverable boosters which demonstrate a clear trajectory toward greater efficiency, reusability, and reduced launch costs (<a href="#ref-SpaceX2024">SpaceX, 2024</a>). At the same time, the paper has identified that these advances are accompanied by measurable environmental effects, such as ionospheric disturbances linked to recent large-scale missions. In this respect, the paper has largely fulfilled its intended purpose by mapping both the technical progress and the emerging challenges of modern rocketry. The research of this paper has reinforced the understanding of future developments in rocket technology.</p>
 
         </div>
